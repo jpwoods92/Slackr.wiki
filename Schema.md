@@ -63,7 +63,7 @@
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
 | `user_id`  |  string  | not null, indexed |
-| `message_id | integer | not null, indexed, foreign_key |
+| `message_id` | integer | not null, indexed, foreign_key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * indexed on user id for fast searching to message user
