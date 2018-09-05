@@ -11,6 +11,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* index on email, session token, and username
 
 ## `teams`
 
@@ -24,6 +25,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+*index on channel id and member id
 
 ## `channels`
 
@@ -42,9 +44,18 @@
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
-| `channel_id`  |  integer  | not null |
-| `member_id`   |  integer  | not null |
+| `channel_id`  |  integer  | not null, indexed |
+| `member_id`   |  integer  | not null, indexed |
+* index on foreign keys for fast searching of members and channels
 
+## `team memberships`
+
+| column name | data type | details  |
+|   :---    |  :---:    | :---    |
+| `id`        |  integer  | not null, primary key |
+| `team_id`  |  integer  | not null, indexed |
+| `member_id`   |  integer  | not null, indexed |
+* index on foreign keys for fast searching of teams
 
 ## `direct messages`
 
@@ -54,7 +65,7 @@
 | `user_id`  |  string  | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
+* indexed on user id for fast searching to message user
 
 ## `messages`
 
@@ -65,6 +76,7 @@
 | `channel_id`   | integer | | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* indexed on user and channel ids for fast searching of specific messages
 
 ## `replies`
 
@@ -75,4 +87,4 @@
 | `message_id`   | integer | | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
+* indexed on user id for lookup of replies
