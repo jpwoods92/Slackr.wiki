@@ -21,7 +21,7 @@
 | `title`   | string | not null |
 | `url` | string | not null, unique |
 | `channel_id`  |  integer  | not null, indexed |
-| `member_id`     |  integer  | not null, indexed, unique |
+| `member_id`   |  integer  | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -32,7 +32,7 @@
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
-| `title`   | string | |not null |
+| `title`   | string | not null |
 | `team_id`   | integer | not null |
 | `description` | string | allow null |
 | `members`  |  string  | not null, indexed |
