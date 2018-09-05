@@ -75,7 +75,7 @@
 |   :---    |  :---:    | :---     |
 | `id`        |  integer  | not null, primary key |
 | `user_id`  |  string  | not null, indexed |
-| `body`  |  text  | not null, indexed |
+| `body`  |  text  | not null |
 | `parent_message_id` |  integer | optional, indexed |
 | `channel_id`   | integer | not null |
 | `created_at` | datetime | not null |
