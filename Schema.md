@@ -73,18 +73,8 @@
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
 | `user_id`  |  string  | not null, indexed |
+| `parent_message_id`  |  integer  | not null, indexed |
 | `channel_id`   | integer | | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * indexed on user and channel ids for fast searching of specific messages
-
-## `replies`
-
-| column name | data type | details  |
-|   :---    |  :---:    | :---    |
-| `id`        |  integer  | not null, primary key |
-| `user_id`  |  string  | not null, indexed |
-| `message_id`   | integer | | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-* indexed on user id for lookup of replies
