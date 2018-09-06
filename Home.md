@@ -1,5 +1,9 @@
 Welcome to the Slackr wiki!
 
-[Slackr Schema](Schema)
+* [Schema](Schema)
 
-[Slackr Sample State](Sample-State)
+* [Sample State](Sample-State)
+
+* [Frontend Routes](Frontend-Routes)
+
+* [Backend Routes](Backend-Routes)
