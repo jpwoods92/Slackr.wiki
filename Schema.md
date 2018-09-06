@@ -37,7 +37,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-## `channel userships`
+## `channel memberships`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
@@ -48,7 +48,7 @@
 * index on foreign keys for fast searching of users and channels
 * permission level can only range from 1-3, 1 being owner level/creator
 
-## `workspace userships`
+## `workspace memberships`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
