@@ -14,7 +14,7 @@
 
 * index on email, session token, and username
 
-## `teams`
+## `workspace`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
@@ -32,32 +32,31 @@
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
 | `title`   | string | not null |
-| `team_id`   | integer | not null |
 | `description` | string | allow null |
-| `members`  |  string  | not null, indexed |
+| `users`  |  string  | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-## `channel memberships`
+## `channel userships`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
-| `channel_id`  |  integer  | not null, indexed |
-| `member_id`   |  integer  | not null, indexed |
+| `channel_id`  |  integer  | not null, indexed, foreign key |
+| `user_id`   |  integer  | not null, indexed, foreign key |
 | `permission_level` | integer | not null |
-* index on foreign keys for fast searching of members and channels
+* index on foreign keys for fast searching of users and channels
 * permission level can only range from 1-3, 1 being owner level/creator
 
-## `team memberships`
+## `workspace userships`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
-| `team_id`  |  integer  | not null, indexed |
-| `member_id`   |  integer  | not null, indexed |
+| `workspace_id`  |  integer  | not null, indexed, foreign key |
+| `user_id`   |  integer  | not null, indexed, foreign key |
 | `permission_level` | integer | not null |
-* index on foreign keys for fast searching of teams
+* index on foreign keys for fast searching of workspace
 * permission level can only range from 1-3, 1 being owner level/creator
 
 ## `direct messages`
@@ -65,7 +64,7 @@
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
-| `user_id`  |  string  | not null, indexed |
+| `user_id`  |  string  | not null, indexed, foreign key |
 | `message_id` | integer | not null, indexed, foreign_key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -76,9 +75,9 @@
 | column name | data type | details  |
 |   :---    |  :---:    | :---     |
 | `id`        |  integer  | not null, primary key |
-| `user_id`  |  string  | not null, indexed |
+| `user_id`  |  string  | not null, indexed, foreign key |
 | `body`  |  text  | not null |
-| `parent_message_id` |  integer | optional, indexed |
+| `parent_message_id` |  integer | optional, indexed, foreign key |
 | `channel_id`   | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
