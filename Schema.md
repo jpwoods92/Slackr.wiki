@@ -37,7 +37,7 @@
 | `description` | string | allow null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* workspace id is optional if the channel is a private chat channel
+* workspace id is optional if the channel is a direct message channel
 * is private refers to whether non-members can see the channel
 ## `channel memberships`
 
