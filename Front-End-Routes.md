@@ -2,7 +2,7 @@ My components are organized as follows:
 
 * `Root`
     * `Slackr App`
-        * `SideBar` (ie. NavBar)
+        * `SideBar` (i.e. NavBar)
         * main chat component
 
 The following routes, defined in `Slackr App`, will render components to the right of the `SideBar`
