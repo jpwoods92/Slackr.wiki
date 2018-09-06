@@ -33,11 +33,12 @@
 | `id`        |  integer  | not null, primary key |
 | `workspace_id` | integer| optional, foreign key |
 | `title`   | string | not null |
-| `is_private`   | boolean | not null, default: false  |
+| `is_private`   | boolean | not null, default: true |
 | `description` | string | allow null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * workspace id is optional if the channel is a private chat channel
+* is private refers to whether non-members can see the channel
 ## `channel memberships`
 
 | column name | data type | details  |
