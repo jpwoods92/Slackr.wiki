@@ -47,7 +47,7 @@
 | `member_id`   |  integer  | not null, indexed |
 | `permission_level` | integer | not null |
 * index on foreign keys for fast searching of members and channels
-* permission level can only range from 1-3 1 being owner level/creator
+* permission level can only range from 1-3, 1 being owner level/creator
 
 ## `team memberships`
 
@@ -58,7 +58,7 @@
 | `member_id`   |  integer  | not null, indexed |
 | `permission_level` | integer | not null |
 * index on foreign keys for fast searching of teams
-* permission level can only range from 1-3 1 being owner level/creator
+* permission level can only range from 1-3, 1 being owner level/creator
 
 ## `direct messages`
 
