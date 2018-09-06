@@ -69,5 +69,6 @@
 | `channel_id`   | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* messages will be cascade deleted if the parent channel is deleted
 * indexed on user and channel ids for fast searching of specific messages
 * can optionally have a parent message for replying to a message
