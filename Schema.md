@@ -14,7 +14,7 @@
 
 * index on email, session token, and username
 
-## `workspace`
+## `workspaces`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
