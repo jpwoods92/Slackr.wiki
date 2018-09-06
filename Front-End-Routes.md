@@ -5,7 +5,7 @@ My components are organized as follows:
         * `SideBar` (ie. NavBar)
         * main chat component
 
-The following routes, definied in `Slackr App`, will render components to the right of the `SideBar`
+The following routes, defined in `Slackr App`, will render components to the right of the `SideBar`
 
 * `/`
     * `Splash` - main page with link to login
