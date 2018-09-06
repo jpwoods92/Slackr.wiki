@@ -44,19 +44,19 @@
         1: {
           id: 1,
           title: "much_wow",
-          teamId: 1,
+          workspaceId: 1,
           description: "We do big things here at much_wow",
           memberIds: [1,2,3,4]
         },
         2: {
           id: 2,
           title: "big_things",
-          teamId: 2,
+          workspaceId: 2,
           description: "we have much wow here at big_things",
           memberIds: [1,2,3,4,5]
         }
       }
-      teams: {
+      workspaces: {
         1: {
           id: 1,
           title: "super_planet_pals",
