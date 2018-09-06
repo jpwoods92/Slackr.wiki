@@ -17,11 +17,15 @@
 
 # `workspace`
 
-`GET /ai/workspaces/:id` - returns info for specific workspace
+`GET /api/workspaces/:id` - returns info for specific workspace
+`POST /api/workspaces` - return a new workspace
+`PATCH /api/workspaces/:id` - return an edited workspace
 
 # `channel`
 
 `GET /api/channels/:id` - returns info for a speciic channel
+`POST /api/channels` - return a new channel
+`PATCH /api/channels/:id` - return an edited channel
 
 # `workspace memberships`
 
