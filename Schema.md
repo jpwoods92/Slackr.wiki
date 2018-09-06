@@ -22,12 +22,10 @@
 | `title`   | string | not null |
 | `url` | string | not null, unique |
 | `channel_id`  |  integer  | not null, indexed |
-| `owner_id`   |  integer  | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 *index on channel id
-* created by one user and referenced on owner id
 
 ## `channels`
 
