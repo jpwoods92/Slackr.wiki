@@ -58,17 +58,6 @@
 * index on foreign keys for fast searching of workspace
 * permission level can only range from 1-3, 1 being owner level/creator
 
-## `direct messages`
-
-| column name | data type | details  |
-|   :---    |  :---:    | :---    |
-| `id`        |  integer  | not null, primary key |
-| `user_id`  |  string  | not null, indexed, foreign key |
-| `message_id` | integer | not null, indexed, foreign_key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-* indexed on user id for fast searching to message user
-
 ## `messages`
 
 | column name | data type | details  |
