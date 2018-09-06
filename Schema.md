@@ -24,7 +24,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-*index on channel id
+* index on channel id
 
 ## `channels`
 
