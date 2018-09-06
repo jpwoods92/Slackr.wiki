@@ -34,7 +34,7 @@
 | `workspace_id` | integer| optional, foreign key |
 | `title`   | string | not null |
 | `is_private`   | boolean | not null, default: true |
-| `description` | string | allow null |
+| `description` | string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * workspace id is optional if the channel is a direct message channel
