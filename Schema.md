@@ -31,10 +31,10 @@
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
-| `workspace_id` | integer| optional, foreign key |
+| `workspace_id` | integer| allow null, foreign key |
 | `title`   | string | not null |
 | `is_private`   | boolean | not null, default: true |
-| `description` | string | optional |
+| `description` | string | allow null|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * workspace id is optional if the channel is a direct message channel
@@ -68,7 +68,7 @@
 | `id`        |  integer  | not null, primary key |
 | `user_id`  |  string  | not null, indexed, foreign key |
 | `body`  |  text  | not null |
-| `parent_message_id` |  integer | optional, indexed, foreign key |
+| `parent_message_id` |  integer | allow null, indexed, foreign key |
 | `channel_id`   | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
