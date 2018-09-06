@@ -1,3 +1,5 @@
 Welcome to the Slackr wiki!
 
-[Slackr Shema](Schema)
+[Slackr Schema](Schema)
+
+[Slackr Sample State](Sample-State)
