@@ -24,5 +24,5 @@ The following routes, defined in `Slackr App`, will render components to the rig
 * `/channels/:channelId/edit`
     * `ChannelForm`
 * `/channels/:channelId`
-    * `privateChatIndex`
+    * `PrivateChatIndex`
 
