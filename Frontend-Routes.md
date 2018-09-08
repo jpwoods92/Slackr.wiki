@@ -14,7 +14,7 @@ The following routes, defined in `Slackr App`, will render components to the rig
 * `/signup`
     * `SessionForm`
 * `/channel/:channelId`
-    * `chatIndex`
+    * `ChatIndex`
 * `/workspaces/new`
     * `WorkspaceForm`
 * `/workspaces/:workspaceId/edit`
