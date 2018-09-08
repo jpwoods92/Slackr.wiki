@@ -19,6 +19,7 @@
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
+| `owner_id` | integer | not null, foreign key |
 | `title`   | string | not null |
 | `url` | string | not null, unique |
 | `created_at` | datetime | not null |
@@ -30,35 +31,32 @@
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
+| `owner_id` | integer | not null, foreign key |
 | `workspace_id` | integer| allow null, foreign key |
 | `title`   | string | not null |
 | `is_private`   | boolean | not null, default: true |
 | `description` | string | allow null|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* workspace id is optional if the channel is a direct message channel
+* workspace id is optional if the channel is a direct message channel, as the only true difference between a standard channel and a direct message channel is whether it belongs to a workspace or not.
 * is private refers to whether non-members can see the channel
-## `channel memberships`
+## `channel_memberships`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
 | `channel_id`  |  integer  | not null, indexed, foreign key |
 | `user_id`   |  integer  | not null, indexed, foreign key |
-| `permission_level` | integer | not null |
 * index on foreign keys for fast searching of users and channels
-* permission level can only range from 1-3, 1 being owner level/creator
 
-## `workspace memberships`
+## `workspace_memberships`
 
 | column name | data type | details  |
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
 | `workspace_id`  |  integer  | not null, indexed, foreign key |
 | `user_id`   |  integer  | not null, indexed, foreign key |
-| `permission_level` | integer | not null |
 * index on foreign keys for fast searching of workspace
-* permission level can only range from 1-3, 1 being owner level/creator
 
 ## `messages`
 
