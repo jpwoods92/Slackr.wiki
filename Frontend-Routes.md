@@ -13,16 +13,16 @@ The following routes, defined in `Slackr App`, will render components to the rig
     * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/workspaces/workspaceId/channel/channelId`
+* `/channel/:channelId`
     * `chatIndex`
 * `/workspaces/new`
     * `WorkspaceForm`
-* `/workspaces/workspaceId/edit`
+* `/workspaces/:workspaceId/edit`
     * `WorkspaceForm`
 * `/channels/new`
     * `ChannelForm`
-* `/channels/channelId/edit`
+* `/channels/:channelId/edit`
     * `ChannelForm`
-* `/channels/channelId`
+* `/channels/:channelId`
     * `privateChatIndex`
 
