@@ -37,7 +37,6 @@
 ### `channel memberships`
 
 * `POST /api/channel_memberships` - add a user to channel
-* `DELETE /api/channel_memberships` - remove a user from the channel
 * `DELETE /api/channel_memberships/:user_id` - remove a user from the channel
 
 ### `messages`
