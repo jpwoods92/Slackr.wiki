@@ -66,7 +66,7 @@
 | `user_id`  |  string  | not null, indexed, foreign key |
 | `body`  |  text  | not null |
 | `parent_message_id` |  integer | allow null, indexed, foreign key |
-| `channel_id`   | integer | not null. indexed, foreign_key |
+| `channel_id`   | integer | not null. indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * messages will be cascade deleted if the parent channel is deleted
