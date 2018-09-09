@@ -2,7 +2,7 @@ Welcome to the Slackr wiki!
 
 * [MVP List](MVP-List)
 
-* [Schema](Schema)
+* [Schema](Database-Schema)
 
 * [Sample State](Sample-State)
 
