@@ -4,7 +4,7 @@
 
 * Users can sign up, sign in, and log out
 * Users can use a demo login to try the site
-* Users can't user certain features without logging in (such as creating workspaces/channels/direct messages or sending/viewing messages.
+* Users can't use certain features without logging in (such as creating workspaces/channels/direct messages or sending/viewing messages.
 
 ### 3. Workspaces (9/14/2018, 1 days)
 
