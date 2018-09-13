@@ -37,7 +37,6 @@
 | `description` | string | allow null|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* workspace id is optional if the channel is a direct message channel, as the only true difference between a standard channel and a direct message channel is whether it belongs to a workspace or not.
 * is private refers to whether non-members can see the channel
 ## `channel_memberships`
 
