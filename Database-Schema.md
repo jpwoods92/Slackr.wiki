@@ -13,17 +13,6 @@
 
 * index on email, session token, and username
 
-## `workspaces`
-
-| column name | data type | details  |
-|   :---    |  :---:    | :---    |
-| `id`        |  integer  | not null, primary key |
-| `owner_id` | integer | not null, foreign key |
-| `title`   | string | not null |
-| `url` | string | not null, unique |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
 
 ## `channels`
 
@@ -46,15 +35,6 @@
 | `channel_id`  |  integer  | not null, indexed, foreign key |
 | `user_id`   |  integer  | not null, indexed, foreign key |
 * index on foreign keys for fast searching of users and channels
-
-## `workspace_memberships`
-
-| column name | data type | details  |
-|   :---    |  :---:    | :---    |
-| `id`        |  integer  | not null, primary key |
-| `workspace_id`  |  integer  | not null, indexed, foreign key |
-| `user_id`   |  integer  | not null, indexed, foreign key |
-* index on foreign keys for fast searching of workspace
 
 ## `messages`
 
