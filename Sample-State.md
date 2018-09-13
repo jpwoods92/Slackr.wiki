@@ -28,11 +28,13 @@
         11: {
           id: 11,
           username: "blue_macaw",
+          workspaceIds: [1,2],
           avatarUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
         },
         25: {
           id: 25,
           username: "blue_toucan",
+          workspaceIds: [1,2],
           avatarUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
         }
       }
