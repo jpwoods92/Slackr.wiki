@@ -31,7 +31,7 @@
 |   :---    |  :---:    | :---    |
 | `id`        |  integer  | not null, primary key |
 | `owner_id` | integer | not null, foreign key |
-| `workspace_id` | integer| allow null, foreign key |
+| `workspace_id` | integer| not null, foreign key |
 | `title`   | string | allow null |
 | `is_private`   | boolean | not null, default: true |
 | `description` | string | allow null|
