@@ -60,7 +60,6 @@
           title: "super_planet_pals",
           url: 'super-planet-pals.slackr.com',
           channelIds: [1,5,4,3],
-          description: "We do big things here at much_wow",
           memberIds: [1,2,3,4]
         },
         2: {
@@ -68,7 +67,6 @@
           title: "big_awesome",
           url: 'big-awesome.slackr.com',
           channelIds: [2,1,5,3],
-          description: "we have much wow here at big_things",
           memberIds: [1,2,3,4,5]
         }
       }
