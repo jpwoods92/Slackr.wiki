@@ -15,12 +15,6 @@
 * `POST /api/session` - log in
 * `DELETE /api/session/:id` - log out
 
-### `workspace`
-
-* `GET /api/workspaces/:id` - returns info for specific workspace
-* `POST /api/workspaces` - return a new workspace
-* `PATCH /api/workspaces/:id` - return an edited workspace
-* `DELETE /api/workspaces/:id` - remove a  specific workspace
 
 ### `channel`
 
@@ -28,11 +22,6 @@
 * `POST /api/channels` - return a new channel
 * `PATCH /api/channels/:id` - return an edited channel
 * `DELETE /api/channes/:id` - remove a  specific channel
-
-### `workspace memberships`
-
-* `POST /api/workspace_memberships` - add a user to workspace
-* `DELETE /api/workspace_memberships/:user_id` - remove a user from the workspace
 
 ### `channel memberships`
 
